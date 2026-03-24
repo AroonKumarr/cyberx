@@ -1,0 +1,43 @@
+{
+  "conversation_id": "971f7cd5-987c-4562-8cfc-870299c1eca9",
+  "topic": "Discuss latest security threats",
+  "agents": [
+    {
+      "agent_id": "ff0c8316-ed2d-45c8-bb39-f53249fa3886"
+    },
+    {
+      "agent_id": "e734db6a-d16a-49f6-bdcc-141b5e945137"
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": "2026-01-07T05:38:31.856858",
+      "sender": "RiskAdvisor",
+      "content": "I apologize, I encountered an error: Error code: 403"
+    },
+    {
+      "timestamp": "2026-01-07T05:38:33.540634",
+      "sender": "SecurityExpert",
+      "content": "I apologize, I encountered an error: Error code: 403"
+    },
+    {
+      "timestamp": "2026-01-07T05:38:35.205748",
+      "sender": "RiskAdvisor",
+      "content": "I apologize, I encountered an error: Error code: 403"
+    },
+    {
+      "timestamp": "2026-01-07T05:38:36.887990",
+      "sender": "SecurityExpert",
+      "content": "I apologize, I encountered an error: Error code: 403"
+    },
+    {
+      "timestamp": "2026-01-07T05:38:38.834789",
+      "sender": "RiskAdvisor",
+      "content": "I apologize, I encountered an error: Error code: 403"
+    }
+  ],
+  "status": "closed",
+  "started_at": "2026-01-07T05:36:20.036696",
+  "summary": "string",
+  "ended_at": "2026-01-07T05:41:02.684798"
+}

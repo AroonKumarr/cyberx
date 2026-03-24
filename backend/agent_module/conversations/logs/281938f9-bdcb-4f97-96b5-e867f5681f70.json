@@ -1,0 +1,17 @@
+{
+  "conversation_id": "281938f9-bdcb-4f97-96b5-e867f5681f70",
+  "topic": "Multi-agent discussion",
+  "agents": [],
+  "messages": [
+    {
+      "timestamp": "2026-02-01T17:29:22.765860",
+      "sender": "user",
+      "content": "what is the recent secrity threds in pakistan tell me short and simple"
+    }
+  ],
+  "status": "running",
+  "started_at": "2026-02-01T17:29:22.705215",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}

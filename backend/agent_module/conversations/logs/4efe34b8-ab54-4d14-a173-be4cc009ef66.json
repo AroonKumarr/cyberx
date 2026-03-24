@@ -1,0 +1,16 @@
+{
+  "conversation_id": "4efe34b8-ab54-4d14-a173-be4cc009ef66",
+  "topic": "Discuss latest security threats",
+  "agents": [
+    {
+      "agent_id": "339018aa-701a-4100-8fd6-538b27cc13c6"
+    },
+    {
+      "agent_id": "45fd56c5-30dc-4419-8718-85928c8219f9"
+    }
+  ],
+  "messages": [],
+  "status": "active",
+  "started_at": "2026-01-07T06:08:16.134937",
+  "summary": null
+}

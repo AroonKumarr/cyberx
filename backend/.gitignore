@@ -1,0 +1,14 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+
+# Secrets and environment variables
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store

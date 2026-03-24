@@ -1,0 +1,11 @@
+{
+  "conversation_id": "686acdf7-4ba5-4e99-887b-cdf3b2db350f",
+  "topic": "Multi-agent discussion",
+  "agents": [],
+  "messages": [],
+  "status": "waiting_for_user",
+  "started_at": "2026-02-01T17:34:56.994719",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}

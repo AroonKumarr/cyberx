@@ -1,0 +1,388 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Orbitron:wght@500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* CyberX Design System - Dark Cybersecurity Command Center */
+
+
+:root {
+  /* Core Dark Theme - Cyber Command Center */
+  --background: 222 47% 6%;
+  --foreground: 210 40% 98%;
+
+  --card: 222 47% 8%;
+  --card-foreground: 210 40% 98%;
+
+  --popover: 222 47% 10%;
+  --popover-foreground: 210 40% 98%;
+
+  /* Primary - Electric Cyan */
+  --primary: 187 100% 50%;
+  --primary-foreground: 222 47% 6%;
+
+  /* Secondary - Muted Slate */
+  --secondary: 217 33% 17%;
+  --secondary-foreground: 210 40% 98%;
+
+  --muted: 217 33% 14%;
+  --muted-foreground: 215 20% 55%;
+
+  /* Accent - Vibrant Blue */
+  --accent: 217 91% 60%;
+  --accent-foreground: 210 40% 98%;
+
+  /* Status Colors */
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 210 40% 98%;
+
+  --success: 142 76% 45%;
+  --success-foreground: 210 40% 98%;
+
+  --warning: 38 92% 50%;
+  --warning-foreground: 222 47% 6%;
+
+  --info: 199 89% 48%;
+  --info-foreground: 222 47% 6%;
+
+  /* Severity Colors */
+  --critical: 0 84% 60%;
+  --high: 25 95% 53%;
+  --medium: 38 92% 50%;
+  --low: 142 76% 45%;
+
+  /* Border & Input */
+  --border: 217 33% 17%;
+  --input: 217 33% 17%;
+  --ring: 187 100% 50%;
+
+  --radius: 0.75rem;
+
+  /* Sidebar */
+  --sidebar-background: 222 47% 5%;
+  --sidebar-foreground: 215 20% 65%;
+  --sidebar-primary: 187 100% 50%;
+  --sidebar-primary-foreground: 222 47% 6%;
+  --sidebar-accent: 217 33% 12%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-border: 217 33% 12%;
+  --sidebar-ring: 187 100% 50%;
+
+  /* Special Effects */
+  --glow-primary: 187 100% 50%;
+  --glow-accent: 217 91% 60%;
+  --gradient-cyber: linear-gradient(135deg, hsl(187 100% 50% / 0.15) 0%, hsl(217 91% 60% / 0.15) 100%);
+  --gradient-card: linear-gradient(145deg, hsl(222 47% 10%) 0%, hsl(222 47% 7%) 100%);
+  --shadow-glow: 0 0 40px hsl(187 100% 50% / 0.15);
+  --shadow-card: 0 4px 24px hsl(0 0% 0% / 0.4);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    font-family: 'Inter', 'system-ui', sans-serif;
+  }
+
+  /* Orbitron for headings, Inter/system-ui for body */
+  .font-heading, h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', 'Inter', 'system-ui', sans-serif;
+    letter-spacing: 0.01em;
+  }
+
+  .font-sans {
+    font-family: 'Inter', 'system-ui', sans-serif;
+  }
+
+  /* Custom Scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-muted/30;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-muted-foreground/30 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-muted-foreground/50;
+  }
+}
+
+@layer components {
+  /* Glowing Effects */
+  .glow-primary {
+    box-shadow: 0 0 20px hsl(var(--primary) / 0.3),
+                0 0 40px hsl(var(--primary) / 0.1);
+  }
+
+  .glow-accent {
+    box-shadow: 0 0 20px hsl(var(--accent) / 0.3),
+                0 0 40px hsl(var(--accent) / 0.1);
+  }
+
+  /* Glassmorphism */
+  .glass {
+    background: hsl(var(--card) / 0.8);
+    backdrop-filter: blur(12px);
+    border: 1px solid hsl(var(--border) / 0.5);
+  }
+
+  .glass-strong {
+    background: hsl(var(--card) / 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid hsl(var(--border) / 0.8);
+  }
+
+  /* Gradient Border */
+  .gradient-border {
+    position: relative;
+    background: linear-gradient(145deg, hsl(var(--card)) 0%, hsl(222 47% 7%) 100%);
+  }
+
+  .gradient-border::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, hsl(var(--primary) / 0.5) 0%, hsl(var(--accent) / 0.3) 100%);
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+  }
+
+  /* Metric Cards */
+  .metric-card {
+    @apply relative overflow-hidden rounded-xl p-6 transition-all duration-300;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-card);
+  }
+
+  .metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-glow), var(--shadow-card);
+  }
+
+  .metric-card::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, hsl(var(--primary) / 0.5) 50%, transparent 100%);
+  }
+
+  /* Status Indicators */
+  .status-dot {
+    @apply w-2 h-2 rounded-full;
+  }
+
+  .status-dot.critical { @apply bg-[hsl(var(--critical))]; }
+  .status-dot.high { @apply bg-[hsl(var(--high))]; }
+  .status-dot.medium { @apply bg-[hsl(var(--medium))]; }
+  .status-dot.low { @apply bg-[hsl(var(--low))]; }
+
+  .status-badge {
+    @apply inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-medium;
+  }
+
+  .status-badge.critical { 
+    @apply bg-[hsl(var(--critical)/0.15)] text-[hsl(var(--critical))]; 
+  }
+  .status-badge.high { 
+    @apply bg-[hsl(var(--high)/0.15)] text-[hsl(var(--high))]; 
+  }
+  .status-badge.medium { 
+    @apply bg-[hsl(var(--medium)/0.15)] text-[hsl(var(--medium))]; 
+  }
+  .status-badge.low { 
+    @apply bg-[hsl(var(--low)/0.15)] text-[hsl(var(--low))]; 
+  }
+  .status-badge.success { 
+    @apply bg-[hsl(var(--success)/0.15)] text-[hsl(var(--success))]; 
+  }
+
+  /* Pulse Animation for Live Indicators */
+  .pulse-live {
+    animation: pulse-glow 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 1;
+      box-shadow: 0 0 0 0 hsl(var(--success) / 0.7);
+    }
+    50% {
+      opacity: 0.8;
+      box-shadow: 0 0 0 8px hsl(var(--success) / 0);
+    }
+  }
+
+  /* Chart Container */
+  .chart-container {
+    @apply p-4 rounded-xl;
+    background: hsl(var(--muted) / 0.3);
+  }
+
+  /* Nav Link Active State */
+  .nav-link-active {
+    @apply relative;
+    background: linear-gradient(90deg, hsl(var(--primary) / 0.15) 0%, transparent 100%);
+  }
+
+  .nav-link-active::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: hsl(var(--primary));
+    border-radius: 0 4px 4px 0;
+  }
+}
+
+@layer utilities {
+  /* Text Gradient */
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+  }
+
+  /* Mono Font for Data */
+  .font-mono-data {
+    font-family: 'JetBrains Mono', monospace;
+    font-feature-settings: "tnum";
+  }
+
+  /* Subtle Grid Background */
+  .bg-grid {
+    background-image: 
+      linear-gradient(hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+
+  /* Fade in animation */
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .animate-slide-in-left {
+    animation: slideInLeft 0.3s ease-out forwards;
+  }
+
+  @keyframes slideInLeft {
+    from {
+      opacity: 0;
+      transform: translateX(-20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateX(0);
+    }
+  }
+}
+
+/* =============================================
+   CyberX Allies Module - Design Tokens & Styles
+   ============================================= */
+
+@layer base {
+  :root {
+    --panel-glow: 193 100% 56%;
+    --panel-glow-2: 166 95% 45%;
+
+    --sidebar-background: 223 56% 8%;
+    --sidebar-foreground: 210 35% 92%;
+    --sidebar-primary: 193 100% 56%;
+    --sidebar-primary-foreground: 220 47% 8%;
+    --sidebar-accent: 225 38% 16%;
+    --sidebar-accent-foreground: 210 40% 98%;
+    --sidebar-border: 220 39% 20%;
+    --sidebar-ring: 193 100% 56%;
+  }
+}
+
+@layer components {
+  .font-display {
+    font-family: "Orbitron", sans-serif;
+    letter-spacing: 0.02em;
+  }
+
+  .cyberx-grid-bg {
+    background-image: linear-gradient(hsl(var(--border) / 0.3) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.3) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .cyberx-panel {
+    @apply rounded-xl border border-border/80 bg-card/80 backdrop-blur-sm;
+    box-shadow: 0 0 0 1px hsl(var(--panel-glow) / 0.22) inset, 0 12px 40px hsl(222 60% 2% / 0.5);
+  }
+
+  .cyberx-pill {
+    @apply inline-flex items-center gap-2 rounded-full border border-border/80 bg-secondary/70 px-3 py-1 text-xs font-medium text-muted-foreground;
+  }
+
+  .cyberx-title {
+    @apply text-2xl font-semibold text-foreground md:text-3xl;
+    font-family: "Orbitron", sans-serif;
+  }
+
+  .cyberx-kpi {
+    @apply rounded-xl border border-border/70 bg-secondary/60 p-4;
+  }
+
+  .cyberx-signature-glow {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .cyberx-signature-glow::before {
+    content: "";
+    position: absolute;
+    inset: -30%;
+    background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), hsl(var(--panel-glow) / 0.35), transparent 45%);
+    transform: translate3d(0, 0, 0);
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cyberx-signature-glow::before {
+      display: none;
+    }
+  }
+}

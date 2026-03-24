@@ -1,0 +1,16 @@
+{
+  "conversation_id": "05ee176d-83e7-448c-a9a0-205fbbfb1838",
+  "topic": "Security Issues in our compnay",
+  "agents": [
+    {
+      "agent_id": "ff0c8316-ed2d-45c8-bb39-f53249fa3886"
+    },
+    {
+      "agent_id": "d144ef85-bb63-48df-8c17-7d10bcb68508"
+    }
+  ],
+  "messages": [],
+  "status": "active",
+  "started_at": "2026-01-14T13:05:42.439409",
+  "summary": null
+}

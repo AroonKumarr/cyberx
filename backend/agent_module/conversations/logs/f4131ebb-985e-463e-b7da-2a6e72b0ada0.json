@@ -1,0 +1,17 @@
+{
+  "conversation_id": "f4131ebb-985e-463e-b7da-2a6e72b0ada0",
+  "topic": "Multi-agent discussion",
+  "agents": [],
+  "messages": [
+    {
+      "timestamp": "2026-02-01T17:40:29.038650",
+      "sender": "user",
+      "content": "what are the recent security threads in pakistan IN SHORT AND SIMPLE"
+    }
+  ],
+  "status": "running",
+  "started_at": "2026-02-01T17:40:28.984730",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}

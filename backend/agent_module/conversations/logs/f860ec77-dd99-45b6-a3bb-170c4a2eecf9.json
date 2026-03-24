@@ -1,0 +1,18 @@
+{
+  "conversation_id": "f860ec77-dd99-45b6-a3bb-170c4a2eecf9",
+  "topic": "Multi-agent discussion",
+  "agents": [
+    {
+      "agent_id": "2021d40c-cb90-4917-af7a-b323deaa3fff"
+    },
+    {
+      "agent_id": "488b0fb3-2990-4ca8-9772-99579bf9dad4"
+    }
+  ],
+  "messages": [],
+  "status": "waiting_for_user",
+  "started_at": "2026-03-03T09:11:31.336575",
+  "summary": null,
+  "current_turn": 6,
+  "current_speaker_index": 0
+}

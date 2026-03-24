@@ -1,0 +1,21 @@
+{
+  "conversation_id": "eeb15b8e-d0c0-42bb-b6af-1ec9904219d9",
+  "topic": "Multi-agent discussion",
+  "agents": [
+    {
+      "agent_id": "sara"
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": "2026-01-31T12:05:21.411312",
+      "sender": "user",
+      "content": "hello"
+    }
+  ],
+  "status": "running",
+  "started_at": "2026-01-31T12:05:21.347210",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}

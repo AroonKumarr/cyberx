@@ -1,0 +1,18 @@
+{
+  "conversation_id": "956a5077-cab7-4472-a239-23546466512e",
+  "topic": "Multi-agent discussion",
+  "agents": [
+    {
+      "agent_id": "omar"
+    },
+    {
+      "agent_id": "sara"
+    }
+  ],
+  "messages": [],
+  "status": "running",
+  "started_at": "2026-02-01T18:13:00.557200",
+  "summary": null,
+  "current_turn": 1,
+  "current_speaker_index": 1
+}

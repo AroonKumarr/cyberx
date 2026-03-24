@@ -1,0 +1,24 @@
+{
+  "conversation_id": "ff6c12c6-c14b-47ff-bfb3-c4772860308f",
+  "topic": "Multi-agent discussion",
+  "agents": [
+    {
+      "agent_id": "aisha"
+    },
+    {
+      "agent_id": "omar"
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": "2026-02-10T08:51:00.551444",
+      "sender": "user",
+      "content": "Hello vCiso"
+    }
+  ],
+  "status": "running",
+  "started_at": "2026-02-10T08:51:00.287070",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}

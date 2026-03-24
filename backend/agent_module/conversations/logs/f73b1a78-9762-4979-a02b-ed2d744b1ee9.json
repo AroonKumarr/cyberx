@@ -1,0 +1,21 @@
+{
+  "conversation_id": "f73b1a78-9762-4979-a02b-ed2d744b1ee9",
+  "topic": "Multi-agent discussion",
+  "agents": [
+    {
+      "agent_id": "aisha"
+    }
+  ],
+  "messages": [
+    {
+      "timestamp": "2026-01-31T12:00:46.141016",
+      "sender": "user",
+      "content": "Draft an incident response plan for ransomware"
+    }
+  ],
+  "status": "running",
+  "started_at": "2026-01-31T12:00:45.980541",
+  "summary": null,
+  "current_turn": 0,
+  "current_speaker_index": 0
+}
