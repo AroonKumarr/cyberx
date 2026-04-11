@@ -3,6 +3,7 @@
 <div align="center">
 
 [![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-aigilityx.com-22c55e?style=for-the-badge)](https://aigilityx.com)
+[![CI](https://github.com/AroonKumarr/CyberX-AI_Agent_Platform/actions/workflows/ci.yml/badge.svg)](https://github.com/AroonKumarr/CyberX-AI_Agent_Platform/actions/workflows/ci.yml)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=flat-square&logo=typescript&logoColor=white)](https://typescriptlang.org)
@@ -10,6 +11,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)](LICENSE)
 
 **A production-grade AI agent platform with multi-provider LLM routing, voice I/O, RAG knowledge base, and real-time WebSocket streaming — deployed live at [aigilityx.com](https://aigilityx.com)**
+
+[Live Demo](https://aigilityx.com) · [API Docs](https://aigilityx.com/docs) · [Deployment Guide](docs/deployment.md) · [Report Bug](https://github.com/AroonKumarr/CyberX-AI_Agent_Platform/issues)
 
 </div>
 
@@ -131,11 +134,19 @@ cyberx/
 │   ├── Dockerfile
 │   └── nginx.conf
 │
+├── docs/
+│   └── deployment.md                   # Self-hosting & cloud deployment guide
+│
 ├── scripts/
 │   ├── setup.sh                        # One-command local setup
 │   └── seed_rag.py                     # Ingest documents into the knowledge base
 │
+├── .github/
+│   └── workflows/
+│       └── ci.yml                      # GitHub Actions CI (tests + lint)
+│
 ├── docker-compose.yml
+├── LICENSE
 ├── .gitignore
 └── README.md
 ```
@@ -181,8 +192,8 @@ cyberx/
 ### 1 — Clone & setup
 
 ```bash
-git clone https://github.com/AroonKumarr/cyberx.git
-cd cyberx
+git clone https://github.com/AroonKumarr/CyberX-AI_Agent_Platform.git
+cd CyberX-AI_Agent_Platform
 chmod +x scripts/setup.sh && ./scripts/setup.sh
 ```
 
@@ -234,7 +245,7 @@ docker compose up --build
 | `GET` | `/api/v1/agents` | List available agent configurations |
 | `GET` | `/api/v1/health` | Health check |
 
-Full interactive docs at `/docs` (Swagger UI) when the server is running.
+Full interactive docs available at `/docs` (Swagger UI) when the server is running.
 
 ---
 
@@ -283,12 +294,24 @@ For self-hosting, see [`docs/deployment.md`](docs/deployment.md) which covers:
 
 ---
 
+## Contributing
+
+Contributions, issues and feature requests are welcome. Feel free to check the [issues page](https://github.com/AroonKumarr/CyberX-AI_Agent_Platform/issues).
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feat/amazing-feature`)
+3. Commit your changes (`git commit -m 'feat: add amazing feature'`)
+4. Push to the branch (`git push origin feat/amazing-feature`)
+5. Open a Pull Request
+
+---
+
 ## License
 
-[MIT](LICENSE)
+Distributed under the [MIT](LICENSE) License.
 
 ---
 
 <div align="center">
-  Built by <a href="https://github.com/AroonKumarr">Aroon Kumar</a> &nbsp;·&nbsp; Live at <a href="https://aigilityx.com">aigilityx.com</a>
+  Built by <a href="https://github.com/AroonKumarr">Aroon Kumar</a> &nbsp;·&nbsp; Live at <a href="https://aigilityx.com">aigilityx.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aroon-kumar0">LinkedIn</a>
 </div>
